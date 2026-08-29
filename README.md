@@ -32,11 +32,6 @@
 - # 🌸 文脉 · 少数民族文化学习与公益平台
 
 > 学习即公益——每一次文化学习，都在点亮乡村手艺人的工坊
-
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Website](https://img.shields.io/badge/demo-在线体验-orange)](https://your-demo-link.com)
-
 ---
 
 ## 📖 项目简介
